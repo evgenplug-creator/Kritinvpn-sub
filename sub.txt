@@ -1,26 +1,23 @@
 #profile-title: 🏳️KritinVPN
 #profile-update-interval: 1
-# Обновлено: 17.12.2026 17:17:59
+# Обновлено: 17.12.2026 21:26:25
 
 # ===== VPN (Hidashimora) =====
-vless://2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac@web-tomcat.pages.dev:443?type=ws&security=tls&fp=chrome&host=web-tomcat.pages.dev&packet-encoding=xudp#🇨🇦 Канада 🔥
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.17.210.74:443?security=tls&type=ws&path=%2Ftyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=safari#🇯🇵 Япония 🔥
-vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:2053?security=tls&type=ws&path=%2Fws&host=twilight-frost-15b0.yigom67484.workers.dev&packetEncoding=xudp&sni=twilight-frost-15b0.yigom67484.workers.dev&fp=chrome&encryption=none#🇳🇱 Нидерланды 🔥
-vless://27653b37-603c-4c90-b1f5-25c4d23f8932@renderer-bridge-2-133.mirra.now:443?security=tls&type=grpc&sni=renderer-bridge-2-133.mirra.now&serviceName=VideoRenderer&alpn=h2#🇩🇪 Германия 🔥
-vless://27653b37-603c-4c90-b1f5-25c4d23f8932@renderer-bridge-2-133.mirra.now:443?mode=gun&security=tls&alpn=h2&encryption=none&type=grpc&serviceName=VideoRenderer&sni=renderer-bridge-2-133.mirra.now&fp=edge#🇩🇪 Германия 🔥
+vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:2053?encryption=none&host=twilight-frost-15b0.yigom67484.workers.dev&path=%2Fws&security=tls&sni=twilight-frost-15b0.yigom67484.workers.dev&type=ws&fp=firefox#🇳🇱 Нидерланды 🔥
+vless://67cd3349-f789-4cbb-8b91-4b6b1654ce7c@3.169.9.125:443?security=tls&sni=djb2br1cgydas.cloudfront.net&alpn=http%2F1.1&fp=chrome&type=ws&host=djb2br1cgydas.cloudfront.net&path=%2F&encryption=none#🇵🇱 Польша 🔥
+vless://e3149c82-00f6-4227-b2c0-b78f1dd81279@172.67.199.126:2053?security=tls&sni=fast.145779.xyz&type=ws&host=fast.145779.xyz&path=%2Fws-tesla&fp=android#🇺🇸 США 🔥
+vless://c83f15bf-1817-4ec8-a19f-6393d226434c@fast.145779.xyz:2053?security=tls&type=ws&path=%2Fws-tesla&sni=fast.145779.xyz&fp=chrome#🇺🇸 США 🔥
+vless://27653b37-603c-4c90-b1f5-25c4d23f8932@renderer-bridge-2-133.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-2-133.mirra.now&path=VideoRenderer&serviceName=VideoRenderer&fp=safari#🇩🇪 Германия 🔥
 
 # ===== LTE (WHITE-SNI-RU) =====
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&type=xhttp&security=reality&path=%2F&host=yandex.ru&mode=auto&sni=yandex.ru&fp=chrome&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77#🇨🇭 Швейцария 🔥
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?mode=auto&path=%2F&security=reality&encryption=none&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&host=SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray&type=xhttp&sni=yandex.ru&sid=77#🇨🇭 Швейцария 🔥
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&security=reality&sni=yandex.ru&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77&fp=chrome&type=xhttp&path=/&host=85.208.69.43&mode=auto#🇨🇭 Швейцария 🔥
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?mode=auto&path=%2F&security=reality&encryption=none&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&fp=chrome&type=xhttp&sni=yandex.ru&sid=77#🇨🇭 Швейцария 🔥
+vless://974a70ac-360a-40c6-b785-f9c6481b6a3a@216.203.21.116:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=QaEaprWFwx75gnmsjbDylPx7RuyqLwJPhUIgxYy5_mQ&sid=2b2e1c9e8b2ba18c&sni=stats.vk-portal.net&fp=edge#🇳🇱 Нидерланды 🔥
+vless://974a70ac-360a-40c6-b785-f9c6481b6a3a@216.203.21.116:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=QaEaprWFwx75gnmsjbDylPx7RuyqLwJPhUIgxYy5_mQ&sid=2b2e1c9e8b2ba18c&sni=stats.vk-portal.net&fp=chrome#🇳🇱 Нидерланды 🔥
+vless://974a70ac-360a-40c6-b785-f9c6481b6a3a@216.203.21.116:443?type=tcp&security=reality&flow=xtls-rprx-vision&pbk=QaEaprWFwx75gnmsjbDylPx7RuyqLwJPhUIgxYy5_mQ&sid=2b2e1c9e8b2ba18c&sni=stats.vk-portal.net&fp=qq#🇳🇱 Нидерланды 🔥
 
 # ===== LTE Mobile (RU) =====
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none&fp=edge#🌐 Сервер 🔥
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#🌐 Сервер 🔥
 
 # ===== Premium (Au1rxx) =====
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@76.9.109.79:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🌐 Сервер 🔥
-vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?flow=xtls-rprx-vision&fp=firefox&pbk=IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk&security=reality&sid=f79125b987dc2e81&sni=www.python.org&type=tcp#🌐 Сервер 🔥
-vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=chrome&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=raw#🌐 Сервер 🔥
-vless://71dfa832-3713-442d-8df7-e743dbd94465@478e9.ggdrops.cc:443?fp=chrome&pbk=QHh_UJffm-Oe4QtuSljlmCBlgCPidsAVY-DGfK9DoCg&security=reality&serviceName=grpc&sid=9cc9137a&sni=478e9.ggdrops.cc&type=grpc#🌐 Сервер 🔥
+vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?flow=xtls-rprx-vision&fp=firefox&host=www.apple.com&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&security=reality&sid=48a23b8e56c6a285&sni=www.apple.com&type=tcp#🌐 Сервер 🔥
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.40.57.135:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&spx=%2F&type=tcp#🌐 Сервер 🔥
+vless://753c69a3-c2c5-42fc-b212-d65be44eff11@186.244.245.117:443?flow=xtls-rprx-vision&fp=firefox&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&security=reality&sid=c5265be9bcd5c30c&sni=gateway.icloud.com&type=raw#🌐 Сервер 🔥
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@92.113.194.7:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🌐 Сервер 🔥
